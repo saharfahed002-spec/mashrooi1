@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mashrooi-v92.28';
+const CACHE_NAME = 'mashrooi-v92.27';
 const ASSETS = [
   './',
   './index.html',
@@ -9,7 +9,10 @@ const ASSETS = [
   './assets/logo.png',
   './assets/icon-192.png',
   './assets/icon-512.png',
-  './assets/icon-maskable-512.png'
+  './assets/icon-maskable-512.png',
+  './assets/icon-cart-custom.jpg',
+  './assets/icon-store-custom.jpg',
+  './assets/icon-truck-custom.jpg'
 ];
 
 self.addEventListener('install', event => {
